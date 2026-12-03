@@ -3,7 +3,7 @@
   "name": "AIAPI for New API",
   "plugins": [
     {
-      "key": "aiapi",
+      "key": "shiyioo_aiapi",
       "name": "AIAPI",
       "website": "https://aiapi.codes",
       "task": false,
@@ -13,8 +13,8 @@
       "versions": [
         {
           "version": "1.0.0",
-          "path": "plugins/tasks/aiapi/1.0.0/plugin.js",
-          "sha256": "152f99d1064893cf2daa9843bb6c2c4e77f337ce147d07a3eabdf023b8527b36",
+          "path": "plugins/tasks/shiyioo_aiapi/1.0.0/plugin.js",
+          "sha256": "d89cb96dcb34bd334038d09b39f1f74ddf86ee66c19088c86ed1ce276919aa5d",
           "minApiVersion": 1,
           "kind": "task",
           "baseUrl": "https://aiapi.codes",

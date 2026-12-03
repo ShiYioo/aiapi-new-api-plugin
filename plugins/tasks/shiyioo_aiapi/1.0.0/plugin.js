@@ -1,6 +1,6 @@
 export const meta = {
   apiVersion: 1,
-  key: "aiapi",
+  key: "shiyioo_aiapi",
   name: "AIAPI",
   version: "1.0.0",
   author: { name: "ShiYioo", url: "https://github.com/ShiYioo" },

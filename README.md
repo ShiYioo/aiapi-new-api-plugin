@@ -1,6 +1,6 @@
 # AIAPI 渠道插件
 
-适用于支持 Provider 插件和阶梯计费表达式价格同步的 New API 版本。使用 AIAPI API Key，支持获取模型、Chat Completions 和 Responses。
+适用于支持 Provider 插件和阶梯计费表达式价格同步的 New API 版本。插件标识为 `shiyioo_aiapi`。使用 AIAPI API Key，支持获取模型、Chat Completions 和 Responses。
 
 ## 安装渠道
 
