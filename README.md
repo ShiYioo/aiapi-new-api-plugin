@@ -20,6 +20,9 @@
 
 ## 刷新价格
 
-运行 `python3 tools/refresh.py` 并提交更新后的 JSON。使用 `--cny-per-usd <汇率>` 另生成 `pricing-usd.json`。若同步使用自己发布的 USD 文件，价格调整选「保留来源价格」。
+[GitHub Actions](https://github.com/ShiYioo/aiapi-new-api-plugin/actions/workflows/refresh-pricing.yml)
+每天北京时间 09:23 拉取一次 AIAPI 公开目录，价格变化时才更新 `pricing-cny.json`。需要提前刷新时，在该工作流页面点击 **Run workflow**。New API 下次点「获取价格」时会读取更新后的快照，实际保存仍需在 New API 里确认。
 
-生成器在来源 schema 变化、单价缺失或出现尚未支持的优先档时失败，保留上一次生成的价格。
+也可以在本地运行 `python3 tools/refresh.py`。使用 `--cny-per-usd <汇率>` 另生成 `pricing-usd.json`，同步自己发布的 USD 文件时选「保留来源价格」。
+
+来源请求失败、单价缺失或出现暂未支持的计费档时，工作流保留上一份有效价格。
