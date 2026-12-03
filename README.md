@@ -6,7 +6,9 @@
 
 1. 在 New API 的插件市场里添加自定义市场源 `https://raw.githubusercontent.com/ShiYioo/aiapi-new-api-plugin/main/index.json`。
 2. 安装 AIAPI，创建一个绑定 AIAPI 的插件渠道，填写 AIAPI API Key。
-3. 点击「获取模型」并保存需要的模型。
+3. 插件预填公开目录的模型。点击「获取模型」核对当前密钥可用的型号，再保存需要的模型。
+
+如果 1.0.0 导致新建渠道报错，请更新并启用 1.0.1。
 
 ## 同步价格
 

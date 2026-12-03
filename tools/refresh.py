@@ -11,7 +11,7 @@ from urllib.request import urlopen
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_URL = "https://aiapi.codes/api/public/catalog"
 PLUGIN_KEY = "shiyioo_aiapi"
-PLUGIN_PATH = Path("plugins/tasks") / PLUGIN_KEY / "1.0.0" / "plugin.js"
+PLUGIN_PATH = Path("plugins/tasks") / PLUGIN_KEY / "1.0.1" / "plugin.js"
 VERSION = PLUGIN_PATH.parent.name
 
 

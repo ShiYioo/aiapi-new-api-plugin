@@ -1,0 +1,31 @@
+export const meta = {
+  apiVersion: 1,
+  key: "shiyioo_aiapi",
+  name: "AIAPI",
+  version: "1.0.1",
+  author: { name: "ShiYioo", url: "https://github.com/ShiYioo" },
+  website: "https://aiapi.codes",
+  icon: "text:AIAPI",
+  description: {
+    en: "Connect AIAPI chat and Responses models",
+    zh: "接入 AIAPI 的聊天和 Responses 模型",
+  },
+  baseUrl: "https://aiapi.codes",
+  models: [
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+  ],
+  relay: [
+    { incoming_path: "/v1/models", upstream_path: "/v1/models" },
+    { incoming_path: "/v1/chat/completions", upstream_path: "/v1/chat/completions" },
+    { incoming_path: "/v1/responses", upstream_path: "/v1/responses" },
+  ],
+};

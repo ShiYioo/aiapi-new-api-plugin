@@ -9,12 +9,12 @@
       "task": false,
       "provider": true,
       "transform": false,
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "versions": [
         {
-          "version": "1.0.0",
-          "path": "plugins/tasks/shiyioo_aiapi/1.0.0/plugin.js",
-          "sha256": "d89cb96dcb34bd334038d09b39f1f74ddf86ee66c19088c86ed1ce276919aa5d",
+          "version": "1.0.1",
+          "path": "plugins/tasks/shiyioo_aiapi/1.0.1/plugin.js",
+          "sha256": "871bd3f2620196097e02e3d5bac92aa51d3b9923e2aa171ef4ea054e369ca330",
           "minApiVersion": 1,
           "kind": "task",
           "baseUrl": "https://aiapi.codes",
