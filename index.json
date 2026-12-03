@@ -1,0 +1,26 @@
+{
+  "indexVersion": 1,
+  "name": "AIAPI for New API",
+  "plugins": [
+    {
+      "key": "aiapi",
+      "name": "AIAPI",
+      "website": "https://aiapi.codes",
+      "task": false,
+      "provider": true,
+      "transform": false,
+      "latest": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "path": "plugins/tasks/aiapi/1.0.0/plugin.js",
+          "sha256": "152f99d1064893cf2daa9843bb6c2c4e77f337ce147d07a3eabdf023b8527b36",
+          "minApiVersion": 1,
+          "kind": "task",
+          "baseUrl": "https://aiapi.codes",
+          "auth": "api_key"
+        }
+      ]
+    }
+  ]
+}

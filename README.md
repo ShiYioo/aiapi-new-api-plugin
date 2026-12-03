@@ -1,0 +1,23 @@
+# AIAPI 渠道插件
+
+适用于支持 Provider 插件和阶梯计费表达式价格同步的 New API 版本。使用 AIAPI API Key，支持获取模型、Chat Completions 和 Responses。
+
+## 安装渠道
+
+1. 在 New API 的插件市场里添加自定义市场源 `https://raw.githubusercontent.com/ShiYioo/aiapi-new-api-plugin/main/index.json`。
+2. 安装 AIAPI，创建一个绑定 AIAPI 的插件渠道，填写 AIAPI API Key。
+3. 点击「获取模型」并保存需要的模型。
+
+## 同步价格
+
+1. 打开「计费 → 模型定价 → 上游价格同步」，选择 AIAPI 渠道。
+2. 将「同步端点」设为 `https://raw.githubusercontent.com/ShiYioo/aiapi-new-api-plugin/main/pricing-cny.json`。
+3. 选择模型，点击「除以汇率」，核对预览后应用同步。站点汇率应为 **1 美元兑换的人民币金额**。源文件的系数来自 AIAPI 的人民币报价，New API 用美元计费。直接选「保留来源价格」会把人民币数值按美元入账。
+
+价格源取自 AIAPI [公开目录](https://aiapi.codes/api/public/catalog) 的 `effective`，包含文本输入、输出、缓存读取和缓存写入单价。公开目录的模型范围可能小于账号通过「获取模型」看到的列表。同步按模型 ID 应用到 New API 的模型定价，其他渠道如果使用同一个模型 ID，也会用到这份定价。
+
+## 刷新价格
+
+运行 `python3 tools/refresh.py` 并提交更新后的 JSON。使用 `--cny-per-usd <汇率>` 另生成 `pricing-usd.json`。若同步使用自己发布的 USD 文件，价格调整选「保留来源价格」。
+
+生成器在来源 schema 变化、单价缺失或出现尚未支持的优先档时失败，保留上一次生成的价格。
